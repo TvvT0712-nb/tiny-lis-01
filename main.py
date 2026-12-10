@@ -1,8 +1,8 @@
-import os;from bisect import*
-i=os.getenv('MAKEFUN_INPUT_DIR','/input')
-os.chdir(i)
+import os
+from bisect import*
+os.chdir('/input')
 f=os.listdir()[0]
-w=open(i[:-5]+'output/'+f[:-2]+'out','w')
+w=open('/output/'+f[:-2]+'out','w')
 d=map(int,open(f).read().split())
 for _ in[0]*next(d):
  a=[]
