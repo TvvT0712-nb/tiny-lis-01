@@ -1,10 +1,8 @@
 import os
 from bisect import*
-os.chdir('/input')
-f=os.listdir()[0]
-w=open('/output/'+f[:-2]+'out','w')
-d=map(int,open(f).read().split())
-for _ in[0]*next(d):
- a=[]
- for _ in[0]*next(d):x=next(d);a[(k:=bisect_left(a,x)):k+1]=x,
- print(len(a),file=w)
+for f in os.listdir('/input'):
+ i=map(int,open('/input/'+f).read().split());d='';t=[]
+ for _ in[0]*next(i):
+  for _ in[0]*next(i):x=next(i);t[(j:=bisect_left(t,x)):j+1]=x,
+  d+=f'{len(t)}\n';t=[]
+ open('/output/'+f[:-2]+'out','w').write(d)
